@@ -1,0 +1,17 @@
+{
+  "name": "ETG Driver Hub",
+  "short_name": "ETG Driver",
+  "description": "E-TukTukGo driver app — accept rides and earn",
+  "start_url": "/dashboard/",
+  "display": "standalone",
+  "background_color": "#0F2027",
+  "theme_color": "#1E8449",
+  "orientation": "portrait-primary",
+  "icons": [
+    {"src": "/static/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "/static/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ],
+  "categories": ["travel", "transportation"],
+  "lang": "en-IN",
+  "scope": "/"
+}
